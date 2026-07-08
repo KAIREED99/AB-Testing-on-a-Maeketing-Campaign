@@ -117,60 +117,6 @@ The analysis answered whether the company should:
 * Statistical testing helps reduce the risk of making decisions based on random variation.
 * The final business recommendation depends on both the statistical result and practical business impact.
 
-## Project Files
-
-```text
-ab-testing-marketing-campaign/
-│
-├── data/
-│   └── ab_test_results.csv
-│
-├── notebooks/
-│   └── ab_testing_marketing_campaign.ipynb
-│
-├── images/
-│   ├── conversion_rate_comparison.png
-│   └── ab_test_summary.png
-│
-├── requirements.txt
-└── README.md
-```
-
-## How to Run This Project
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/your-username/ab-testing-marketing-campaign.git
-```
-
-### 2. Install required packages
-
-```bash
-pip install -r requirements.txt
-```
-
-### 3. Open the notebook
-
-Open the Jupyter Notebook file:
-
-```text
-notebooks/ab_testing_marketing_campaign.ipynb
-```
-
-Run the notebook step by step to reproduce the data cleaning, exploratory analysis, statistical testing, and final business recommendation.
-
-## Example Requirements File
-
-```text
-pandas
-numpy
-matplotlib
-seaborn
-statsmodels
-jupyter
-```
-
 ## Skills Demonstrated
 
 This project demonstrates the following skills:
